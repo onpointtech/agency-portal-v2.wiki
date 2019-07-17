@@ -1,7 +1,16 @@
-Welcome to the agency-portal-v2 wiki!
-# Welcome to our Angular Portal Proof of Concept
+# Welcome to our Angular Portal Proof of Concept Wiki
 
 We made this portal to recreate the original agency portal, to go about upgrading from angular 1 to angular 8. This is our guide to be able to use this project in the future
+
+Project name:
+Description:
+Table of Contents:
+Installation:
+Usage: 
+Contributing:
+Credits: 
+License:
+
 
 ## Running Guide
 1. Build the angular project
